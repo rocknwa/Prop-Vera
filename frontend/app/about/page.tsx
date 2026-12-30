@@ -135,6 +135,18 @@ export default function AboutPage() {
             </p>
           </section>
 
+          <section className="space-y-4">
+            <h2 className="text-2xl font-bold">Earning from shares</h2>
+            <p className="text-muted">
+              When income from a property, such as rent, is distributed, each shareholder receives USDC in
+              proportion to the shares they hold. You can also offer your shares to other investors.
+              Payouts have no fixed schedule, and neither income nor a sale is guaranteed.
+            </p>
+            <p>
+              <Link href="/docs#dividends" className="text-primary underline">See how payouts are calculated</Link>
+            </p>
+          </section>
+
           <section className="space-y-6">
             <h2 className="text-2xl font-bold">Roadmap</h2>
             <ol className="space-y-10 border-l-2 border-border pl-6">
