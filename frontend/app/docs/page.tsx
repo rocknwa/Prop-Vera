@@ -14,6 +14,7 @@ const sections = [
   ["whole", "Buy a whole property"],
   ["fractional", "Buy shares"],
   ["portfolio", "Manage your shares"],
+  ["dividends", "Earn dividends"],
   ["market", "Buy from other investors"],
   ["partners", "List a property"],
   ["fees", "Fees"],
@@ -104,7 +105,24 @@ export default function DocsPage() {
               "Transfer shares: enter the recipient’s wallet address and an amount, select Approve if asked, then Transfer.",
               "Sell shares: enter the number of shares and a price per share, select Approve if asked, then List.",
             ]} />
-            <p>To withdraw a listing, open My Listings and select Cancel. Your shares return to your wallet. Dividends, when sent, arrive in your wallet as USDC with nothing to claim.</p>
+            <p>To withdraw a listing, open My Listings and select Cancel. Your shares return to your wallet.</p>
+          </Section>
+
+          <Section id="dividends" title="Earn dividends">
+            <p>
+              Owning shares can earn you a portion of the income from a property, such as rent. When income is
+              distributed for that property, PropVera sends USDC to your wallet. There is nothing to claim.
+            </p>
+            <p>Your payout matches your portion of all the property’s shares:</p>
+            <p className="font-semibold">Your payout = amount distributed × your shares ÷ total shares</p>
+            <p>
+              For example, if you hold 50 of 1,000 shares and 2,000 USDC is distributed, you receive 100 USDC.
+            </p>
+            <Bullets items={[
+              "Payments are sent by PropVera admins. There is no fixed schedule, and returns are not guaranteed.",
+              "Shares you have listed but not yet sold still count as yours.",
+              "Once shares are sold or transferred, later payouts go to the new holder.",
+            ]} />
           </Section>
 
           <Section id="market" title="Buy from other investors">
